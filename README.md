@@ -196,7 +196,7 @@ Each letter of the alphabet is replaced with another letter according to your cu
 
 ```
 1. Run the tool:
-   $ python3 python3 vigenere.py 
+   $ python3 vigenere.py 
 
 2. Main Menu appears - Choose Vigenère:
    [?] Choose a cipher method (0-5): 1
@@ -534,10 +534,10 @@ python3 -m pip install colorama
 python3 --version
 
 # Make script executable (Linux/Mac)
-chmod +x crypto_tool_enhanced.py
+chmod +x vigenere.py 
 
 # Try running with full path
-python3 /full/path/to/crypto_tool_enhanced.py
+python3 /full/path/to/vigenere.py 
 ```
 
 ---
@@ -661,7 +661,7 @@ For real security needs, use:
 pip install colorama
 
 # Run
-python3 crypto_tool_enhanced.py
+python3 vigenere.py 
 
 # Navigate
 1-5: Choose cipher
