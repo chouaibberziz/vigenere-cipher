@@ -71,7 +71,7 @@ pip3 install colorama
 chmod +x python3 vigenere.py 
 
 # Run the tool
-python3 python3 vigenere.py 
+python3 vigenere.py 
 ```
 
 ---
