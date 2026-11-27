@@ -98,7 +98,7 @@ START
 
 1. **Launch the tool**
    ```bash
-   python3 crypto_python3 vigenere.py 
+   python3 vigenere.py 
    ```
 
 2. **Main Menu appears** - Shows 5 cipher methods:
