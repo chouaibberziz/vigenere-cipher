@@ -68,10 +68,10 @@ pip3 install colorama
 ### Step 3: Download and Run
 ```bash
 # Make the script executable (Linux/Mac)
-chmod +x crypto_tool_enhanced.py
+chmod +x python3 vigenere.py 
 
 # Run the tool
-python3 crypto_tool_enhanced.py
+python3 python3 vigenere.py 
 ```
 
 ---
@@ -98,7 +98,7 @@ START
 
 1. **Launch the tool**
    ```bash
-   python3 crypto_tool_enhanced.py
+   python3 crypto_python3 vigenere.py 
    ```
 
 2. **Main Menu appears** - Shows 5 cipher methods:
@@ -196,7 +196,7 @@ Each letter of the alphabet is replaced with another letter according to your cu
 
 ```
 1. Run the tool:
-   $ python3 crypto_tool_enhanced.py
+   $ python3 python3 vigenere.py 
 
 2. Main Menu appears - Choose Vigenère:
    [?] Choose a cipher method (0-5): 1
